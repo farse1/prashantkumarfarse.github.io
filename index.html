@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Senior Project Manager with 15+ years experience in Cloud Transformation, Data Centre Operations and IT Infrastructure across UAE Government, Oil & Gas, Aviation and Banking sectors.">
+<meta name="keywords" content="Prashant Kumar, Project Manager, PMP, ITIL, Azure, Cloud Transformation, UAE, Data Centre, Senior Project Manager">
+<meta name="author" content="Prashant Kumar">
+<meta property="og:title" content="Prashant Kumar (FARSE) — Senior Project Manager">
+<meta property="og:description" content="PMP & ITIL certified Senior PM with 15+ years in Cloud, Data Centre & IT Infrastructure across UAE Government and Global enterprises.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prashantkumar-pm.github.io">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Prashant Kumar — Senior Project Manager">
+<meta name="twitter:description" content="PMP & ITIL certified | Cloud Transformation | Data Centre | UAE">
+<link rel="canonical" href="https://prashantkumar-pm.github.io">
+<title>Prashant Kumar (FARSE) — Senior Project Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f5f5f3;
+    color: #1a1a1a;
+    min-height: 100vh;
+    padding: 2rem 1rem;
+  }
+  .profile {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 2.5rem 2.5rem;
+    box-shadow: 0 2px 24px rgba(0,0,0,0.07);
+  }
+  .hero {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #e8e8e4;
+  }
+  .avatar {
+    width: 88px; height: 88px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #185FA5, #0C447C);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; font-weight: 500; color: #E6F1FB; flex-shrink: 0;
+  }
+  .name {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px; font-weight: 700; color: #111; line-height: 1.2;
+  }
+  .name .suffix { font-size: 14px; color: #888; font-family: 'DM Sans', sans-serif; font-weight: 400; }
+  .title-line {
+    font-size: 13px; color: #666; margin-top: 6px;
+    letter-spacing: 0.04em; text-transform: uppercase; font-weight: 400;
+  }
+  .contact-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .contact-pill {
+    font-size: 12px; color: #185FA5; background: #E6F1FB;
+    padding: 4px 10px; border-radius: 20px;
+  }
+  .section { margin: 1.75rem 0; }
+  .sec-label {
+    font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: #aaa; font-weight: 500; margin-bottom: 10px;
+  }
+  .summary-text { font-size: 15px; line-height: 1.8; color: #444; }
+  .summary-text strong { color: #111; font-weight: 500; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; }
+  .kpi {
+    background: #f7f7f5; border-radius: 8px;
+    padding: 0.9rem 1rem; text-align: center;
+  }
+  .kpi-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px; color: #111; font-weight: 600;
+  }
+  .kpi-desc { font-size: 11px; color: #777; margin-top: 4px; line-height: 1.4; }
+  .timeline {
+    border-left: 2px solid #e8e8e4;
+    padding-left: 1.4rem;
+    display: flex; flex-direction: column; gap: 1.6rem;
+  }
+  .job { position: relative; }
+  .job::before {
+    content: '';
+    position: absolute; left: -1.55rem; top: 5px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: #fff; border: 2px solid #378ADD;
+  }
+  .job.current::before { background: #378ADD; }
+  .job-header {
+    display: flex; justify-content: space-between;
+    align-items: flex-start; flex-wrap: wrap; gap: 4px;
+  }
+  .job-company { font-size: 15px; font-weight: 500; color: #111; }
+  .job-period { font-size: 12px; color: #aaa; white-space: nowrap; }
+  .job-role { font-size: 13px; color: #185FA5; margin: 3px 0 3px; }
+  .job-client { font-size: 12px; color: #777; font-style: italic; margin-bottom: 8px; }
+  .job-bullets { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+  .job-bullets li {
+    font-size: 13px; color: #555; padding-left: 14px;
+    position: relative; line-height: 1.65;
+  }
+  .job-bullets li::before { content: '—'; position: absolute; left: 0; color: #ccc; }
+  .skills-wrap { display: flex; flex-wrap: wrap; gap: 7px; }
+  .skill-tag {
+    font-size: 12px; padding: 4px 10px; border-radius: 20px;
+    border: 1px solid #ddd; color: #555;
+  }
+  .skill-tag.highlight {
+    background: #E6F1FB; border-color: transparent; color: #185FA5;
+  }
+  .cert-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+  .cert-card {
+    background: #f7f7f5; border-radius: 8px;
+    padding: 0.75rem 1rem; display: flex; flex-direction: column; gap: 3px;
+  }
+  .cert-name { font-size: 13px; font-weight: 500; color: #111; }
+  .cert-detail { font-size: 11px; color: #888; }
+  .edu-list { display: flex; flex-direction: column; gap: 8px; }
+  .edu-item {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    padding: 0.75rem 1rem; border: 1px solid #eee; border-radius: 8px;
+  }
+  .edu-deg { font-size: 13px; font-weight: 500; color: #111; }
+  .edu-inst { font-size: 12px; color: #777; margin-top: 2px; }
+  .edu-year { font-size: 12px; color: #aaa; white-space: nowrap; }
+  .achieve-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 7px; }
+  .achieve-item {
+    font-size: 12px; color: #555;
+    padding: 7px 10px; border-left: 2px solid #378ADD; line-height: 1.55;
+  }
+  .footer {
+    display: flex; flex-wrap: wrap; gap: 16px;
+    margin-top: 1.5rem; padding-top: 1.25rem;
+    border-top: 1px solid #e8e8e4;
+  }
+  .footer-item { font-size: 12px; color: #666; }
+  .footer-item span { color: #111; font-weight: 500; }
+  .divider { border: none; border-top: 1px solid #eee; margin: 0.25rem 0; }
+
+  @media (max-width: 600px) {
+    .profile { padding: 1.5rem 1.25rem; }
+    .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    .cert-grid { grid-template-columns: 1fr; }
+    .achieve-grid { grid-template-columns: 1fr; }
+    .hero { grid-template-columns: 1fr; }
+    .avatar { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="profile">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="avatar">PK</div>
+    <div>
+      <div class="name">Prashant Kumar <span class="suffix">(FARSE)</span></div>
+      <div class="title-line">Senior Project Manager · Service Delivery · Cloud Transformation · Data Centre</div>
+      <div class="contact-row">
+        <span class="contact-pill">Dubai &amp; Abu Dhabi, UAE</span>
+        <span class="contact-pill">+971-503080656 · +971-567526239</span>
+        <span class="contact-pill">prashant.kumar.farse1@gmail.com</span>
+        <span class="contact-pill">PMP · ITIL V3/V4 · Azure · CCNA</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROFILE SUMMARY -->
+  <div class="section">
+    <div class="sec-label">Profile</div>
+    <div class="summary-text">
+      Results-driven Senior Project Manager with <strong>15+ years</strong> delivering large-scale IT infrastructure, cloud transformation, data centre operations and civil infrastructure programmes across <strong>UAE Government, Oil &amp; Gas, Aviation, Banking and Telecom</strong> sectors. PMP and ITIL-certified leader with a track record of SLA governance, CAPEX/OPEX budget ownership, vendor management and mission-critical system availability. Hands-on across <strong>Microsoft Azure, AWS, OCI, VMware, M365 and ServiceNow</strong>.
+    </div>
+  </div>
+
+  <!-- KPI METRICS -->
+  <div class="section">
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-num">15+</div>
+        <div class="kpi-desc">Years of IT &amp; Infrastructure leadership</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">17</div>
+        <div class="kpi-desc">Cross-functional team managed at HCL</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">15+</div>
+        <div class="kpi-desc">Global customer accounts (WNS)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">8</div>
+        <div class="kpi-desc">Professional certifications held</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="sec-label">Professional Experience</div>
+    <div class="timeline">
+
+      <div class="job current">
+        <div class="job-header">
+          <div>
+            <div class="job-company">Secure Tech LLC</div>
+            <div class="job-role">Project Manager — Data Centre, ELV &amp; Civil Infrastructure</div>
+            <div class="job-client">UAE Federal Government: MOI, MOE, ENEC (BNPP), Qasr Al Watan &amp; Presidential Court</div>
+          </div>
+          <div class="job-period">May 2024 – Present · Abu Dhabi</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Delivered multi-site IT infrastructure modernisation covering network, servers, storage and cloud</li>
+          <li>Designed scalable network architecture with firewall, VPN and segmentation to government standards</li>
+          <li>Implemented cybersecurity controls: endpoint protection, IDS and patch management</li>
+          <li>Oversaw vendor coordination, procurement, SLA governance and contract compliance</li>
+          <li>Maintained high-availability and DR solutions for Civil, MEP and Infrastructure projects</li>
+          <li>Managed IT asset lifecycle and configuration documentation per ITIL audit standards</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-company">HCL Technologies Ltd.</div>
+            <div class="job-role">Service Delivery Manager — Infrastructure &amp; Data Centre Operations</div>
+            <div class="job-client">Schlumberger, Shell Markets, AB Volvo, Morgan Stanley &amp; Bank of America</div>
+          </div>
+          <div class="job-period">Jul 2021 – Apr 2024 · Dubai</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Led a team of 17 across L1–L3 infrastructure operations with 24/7 NOC monitoring</li>
+          <li>Drove Major Incident Management, RCA, ITSM governance and Change Control</li>
+          <li>Managed M365, Teams, OneDrive and Exchange environments with vulnerability patching</li>
+          <li>Conducted performance monitoring and infrastructure capacity optimisation</li>
+          <li>Executed data centre modernisation and cloud migration projects on Azure and OCI</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-company">WNS Global Services Pvt. Ltd.</div>
+            <div class="job-role">Service Delivery Manager (SMCOE)</div>
+            <div class="job-client">SITA, Orange Business, China Airlines, Qantas, ANA, Japan Airlines, Cathay Pacific</div>
+          </div>
+          <div class="job-period">Aug 2019 – Jul 2021 · Gurgaon</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Managed service operations across 15+ customer accounts on a daily basis</li>
+          <li>Led failover readiness and network resilience testing programmes</li>
+          <li>Delivered Agile training and framework to internal teams and clients</li>
+          <li>Focused on service management, service audits and CSI activities</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-company">Ali Bin Ali Technology Solutions LLC</div>
+            <div class="job-role">Team Lead, Service Desk</div>
+            <div class="job-client">Qatar Steel &amp; Qatar Gas</div>
+          </div>
+          <div class="job-period">Jan 2019 – Jul 2019 · Doha</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Led a 10-member team ensuring 24/7 Service Desk operations</li>
+          <li>Established process framework for SD handling, fulfilment and request routing</li>
+          <li>Monitored network devices, server health and daily routine tasks</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-company">Tech Mahindra Ltd.</div>
+            <div class="job-role">Senior Analyst — Infrastructure</div>
+            <div class="job-client">Videocon D2H, Eir (Ireland), Paytm, AB Volvo, Cisco, Thomson Reuters</div>
+          </div>
+          <div class="job-period">Jan 2016 – Jan 2019 · Bangalore</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Documented ITSM process requirements and improved delivery efficiency</li>
+          <li>Mentored team members accelerating skill development across the unit</li>
+          <li>Implemented process-based time-saving strategies and workflow improvements</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div>
+            <div class="job-company">Adecco India Pvt. Ltd.</div>
+            <div class="job-role">Data Manager</div>
+            <div class="job-client">Vodafone India &amp; Vodafone Business Services</div>
+          </div>
+          <div class="job-period">May 2015 – Jan 2016 · New Delhi</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Worked on customer connectivity solutions: ILL, PRI, MPLS, VPN</li>
+          <li>Streamlined data workflows improving operational efficiency</li>
+          <li>Implemented RF solutions for ILL, PRI and MPLS connectivity</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CORE SKILLS -->
+  <div class="section">
+    <div class="sec-label">Core Skills</div>
+    <div class="skills-wrap">
+      <span class="skill-tag highlight">PMP</span>
+      <span class="skill-tag highlight">ITIL V3 &amp; V4</span>
+      <span class="skill-tag highlight">Microsoft Azure</span>
+      <span class="skill-tag highlight">AWS</span>
+      <span class="skill-tag highlight">OCI</span>
+      <span class="skill-tag highlight">ServiceNow</span>
+      <span class="skill-tag highlight">Cisco CCNA</span>
+      <span class="skill-tag highlight">VMware</span>
+      <span class="skill-tag">Program Management</span>
+      <span class="skill-tag">Data Centre Operations</span>
+      <span class="skill-tag">Cloud Migration &amp; Governance</span>
+      <span class="skill-tag">CAPEX / OPEX Budgeting</span>
+      <span class="skill-tag">SLA &amp; KPI Governance</span>
+      <span class="skill-tag">Vendor Management</span>
+      <span class="skill-tag">Incident &amp; Change Management</span>
+      <span class="skill-tag">Business Continuity &amp; DR</span>
+      <span class="skill-tag">M365 &amp; Exchange</span>
+      <span class="skill-tag">Power BI</span>
+      <span class="skill-tag">SIAM</span>
+      <span class="skill-tag">Cybersecurity Controls</span>
+      <span class="skill-tag">Stakeholder Management</span>
+      <span class="skill-tag">WBS &amp; PMO</span>
+      <span class="skill-tag">AI Project Management</span>
+      <span class="skill-tag">Nexthink</span>
+    </div>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <div class="section">
+    <div class="sec-label">Certifications</div>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-name">PMP — Project Management Professional</div>
+        <div class="cert-detail">PMI · Membership ID: 11951770</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">ITIL V3 &amp; V4 Foundation</div>
+        <div class="cert-detail">ITSM Governance &amp; Service Management</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">SIAM Foundation &amp; Professional</div>
+        <div class="cert-detail">Service Integration and Management</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">Microsoft MCP — Azure</div>
+        <div class="cert-detail">Cloud Architecture &amp; Administration</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">Cisco CCNA</div>
+        <div class="cert-detail">Network Engineering &amp; Administration</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">VMware Associate &amp; Professional</div>
+        <div class="cert-detail">Virtualisation &amp; Infrastructure</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">ServiceNow Certified Admin</div>
+        <div class="cert-detail">ITSM Platform Administration</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-name">Power BI Data Analyst</div>
+        <div class="cert-detail">Microsoft Data &amp; Reporting</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="sec-label">Education</div>
+    <div class="edu-list">
+      <div class="edu-item">
+        <div>
+          <div class="edu-deg">D.B.A. — Business Administration &amp; Project Management (Appearing)</div>
+          <div class="edu-inst">Kennedy University of Baptist, Florida</div>
+        </div>
+        <div class="edu-year">2025</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="edu-deg">M.B.A. — Project Management &amp; International Business</div>
+          <div class="edu-inst">Welingkar Institute of Management, Mumbai</div>
+        </div>
+        <div class="edu-year">2019</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="edu-deg">B.Tech. — Electronics &amp; Communication Engineering</div>
+          <div class="edu-inst">Amity University, Lucknow</div>
+        </div>
+        <div class="edu-year">2015</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="edu-deg">Research Fellowship (FARSE)</div>
+          <div class="edu-inst">OARS (Cambridge), Massachusetts</div>
+        </div>
+        <div class="edu-year">2013</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS -->
+  <div class="section">
+    <div class="sec-label">Selected Achievements</div>
+    <div class="achieve-grid">
+      <div class="achieve-item">Fellow of Engineering Research Council (FERC) — Global Journals US</div>
+      <div class="achieve-item">Outstanding Toastmaster Award — Tech Mahindra Bangalore</div>
+      <div class="achieve-item">1000 Leaders Training Program — Tech Mahindra Leadership recommendation</div>
+      <div class="achieve-item">Amazing Associate &amp; Amazing Family Awards — Tech Mahindra Foundation</div>
+      <div class="achieve-item">First Prize — "Ability to Feasibility" competition, Vodafone India</div>
+      <div class="achieve-item">Young Achiever (Amity Ratna) Award — Amity University</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-item"><span>Languages:</span> English &amp; Hindi (Native) · German (Professional)</div>
+    <div class="footer-item"><span>UAE Driving License</span> valid until Dec 2027 · CICPA</div>
+   
